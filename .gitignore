@@ -1,0 +1,14 @@
+### Node / npm ###
+node_modules/
+*.log
+
+### IntelliJ IDEA ###
+.idea
+*.iml
+
+### 工具工作目录 ###
+.codebuddy
+
+### macOS ###
+.DS_Store
+._*

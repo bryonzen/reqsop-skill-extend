@@ -1,0 +1,24 @@
+{
+  "name": "reqsop-skill-extend",
+  "version": "1.0.0",
+  "description": "reqsop-skill 扩展命令套件安装器：通用、可选的 reqsop 扩展 skill（如 reqsop-flow 工作流编排）",
+  "license": "UNLICENSED",
+  "bin": {
+    "reqsop-extend": "bin/reqsop-extend.js"
+  },
+  "files": [
+    "bin/",
+    "skills/",
+    "commands/",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=16.7.0"
+  },
+  "keywords": [
+    "reqsop",
+    "codebuddy",
+    "claude",
+    "skills"
+  ]
+}
