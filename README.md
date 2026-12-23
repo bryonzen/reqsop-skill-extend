@@ -1,6 +1,6 @@
 # reqsop-skill-extend
 
-[`reqsop-skill`](../reqsop-skill) 的扩展命令套件：存放通用、可选的 reqsop 扩展 skill，不改变主套件的安装与流程。需要先安装主套件（`reqsop init`）。
+[`reqsop-skill`](https://github.com/bryonzen/reqsop-skill) 的扩展命令套件：存放通用、可选的 reqsop 扩展 skill，不改变主套件的安装与流程。需要先安装主套件（`reqsop init`）。
 
 ## 扩展命令一览
 
